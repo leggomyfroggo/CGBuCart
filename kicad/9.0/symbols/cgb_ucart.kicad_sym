@@ -157,14 +157,14 @@
 			(pin bidirectional line
 				(at 10.16 34.29 180)
 				(length 5.08)
-				(name "VIN"
+				(name "PHI"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "49"
+				(number "41"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -679,14 +679,14 @@
 			(pin bidirectional line
 				(at 10.16 -39.37 180)
 				(length 5.08)
-				(name "PHI"
+				(name "VIN"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "41"
+				(number "49"
 					(effects
 						(font
 							(size 1.27 1.27)
