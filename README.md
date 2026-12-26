@@ -2,7 +2,14 @@
 ![CGB uCart on a standard sized cartridge](header_image.jpg)
 CGB uCart is a spec for a small format Game Boy and Game Boy Color cartridge standard. Originally designed for the Time Frog Color and Egg Boy Color due to their small size requirements, I'm opening up the spec for others to utilize in their own projects.
 
-## Reference Files
+## License
+Everything in this repo is licensed under the MIT license. See `LICENSE` for complete information.
+
+Special thanks to HDR for opening up his designs to the new license:
+
+![Permission granted](hdr_permission.png)
+
+## Primitives
 - KiCad
     - `cgb_ucart.kicad_sym`
         - Reference symbol for the card edge connector. 32-pins laid out to match OEM GB/GBC cartridge for easy implementation into existing designs. Pin numbers correspond to the associated pins on the M.2 edge connector. Used in conjuction with reference footprint.
@@ -11,6 +18,13 @@ CGB uCart is a spec for a small format Game Boy and Game Boy Color cartridge sta
 - CAD
     - `cgbucart_snapfit_mm_dd_yy.step`
         - Reference cartridge shell that conforms to physical spec and is verified to work with Time Frog Color and Egg Boy Color. Includes two components that are intended to snap fit together without fasteners. Recommended materials are POM(Delrin) and PC. SLS and MJF nylon should also work, but are untested.
+
+## Reference designs
+- MBC3
+  - Flash + FRAM design forked from the design by HDR.
+  - Notes: Includes battery and RTC.
+- MBC5
+  - Flash + FRAM design forked from the design by HDR.
 
 ## Physical Spec
 - Connector
